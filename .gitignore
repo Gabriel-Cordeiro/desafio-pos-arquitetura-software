@@ -1,0 +1,55 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.temp
+*.tmp
+*.sln.docstates
+
+# Rider/JetBrains
+.idea/
+*.sln.iml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dotnet tools
+.store/
+.tools/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Azure
+*.publishsettings
+
+# Backup & reports
+*_i.c
+*_p.c
+*.pidb
+*.svclog
+
