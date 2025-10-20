@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/gabrielcordeiro/projects/pos/DesafioArquitetoSoftware/CustomerApi/CustomerApi.csproj": {}
+    "/Users/gabrielcordeiro/projects/pos/desafio-pos-arquitetura-software/CustomerApi/CustomerApi.csproj": {}
   },
   "projects": {
-    "/Users/gabrielcordeiro/projects/pos/DesafioArquitetoSoftware/CustomerApi/CustomerApi.csproj": {
+    "/Users/gabrielcordeiro/projects/pos/desafio-pos-arquitetura-software/CustomerApi/CustomerApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/gabrielcordeiro/projects/pos/DesafioArquitetoSoftware/CustomerApi/CustomerApi.csproj",
+        "projectUniqueName": "/Users/gabrielcordeiro/projects/pos/desafio-pos-arquitetura-software/CustomerApi/CustomerApi.csproj",
         "projectName": "CustomerApi",
-        "projectPath": "/Users/gabrielcordeiro/projects/pos/DesafioArquitetoSoftware/CustomerApi/CustomerApi.csproj",
+        "projectPath": "/Users/gabrielcordeiro/projects/pos/desafio-pos-arquitetura-software/CustomerApi/CustomerApi.csproj",
         "packagesPath": "/Users/gabrielcordeiro/.nuget/packages/",
-        "outputPath": "/Users/gabrielcordeiro/projects/pos/DesafioArquitetoSoftware/CustomerApi/obj/",
+        "outputPath": "/Users/gabrielcordeiro/projects/pos/desafio-pos-arquitetura-software/CustomerApi/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/gabrielcordeiro/.nuget/NuGet/NuGet.Config"

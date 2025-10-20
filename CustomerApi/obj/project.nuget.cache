@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "SmaOPwMpPbA=",
+  "dgSpecHash": "+o02BRc4AAM=",
   "success": true,
-  "projectFilePath": "/Users/gabrielcordeiro/projects/pos/DesafioArquitetoSoftware/CustomerApi/CustomerApi.csproj",
+  "projectFilePath": "/Users/gabrielcordeiro/projects/pos/desafio-pos-arquitetura-software/CustomerApi/CustomerApi.csproj",
   "expectedPackageFiles": [
     "/Users/gabrielcordeiro/.nuget/packages/microsoft.aspnetcore.openapi/8.0.8/microsoft.aspnetcore.openapi.8.0.8.nupkg.sha512",
     "/Users/gabrielcordeiro/.nuget/packages/microsoft.entityframeworkcore/9.0.10/microsoft.entityframeworkcore.9.0.10.nupkg.sha512",

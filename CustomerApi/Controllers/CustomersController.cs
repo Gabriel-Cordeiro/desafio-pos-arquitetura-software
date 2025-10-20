@@ -20,7 +20,7 @@ public class CustomersController(ICustomerService service) : ControllerBase
         return Ok(customers);
     }
 
-    [HttpGet("{id:guid}")]
+    [HttpGet("{id:guid}", Name = "GetCustomerById")]
     [SwaggerOperation(Summary = "Get customer by id", Description = "Returns the customer that matches the informed identifier.")]
     public async Task<ActionResult<Customer>> GetByIdAsync(Guid id)
     {
@@ -56,7 +56,7 @@ public class CustomersController(ICustomerService service) : ControllerBase
     {
         var created = await _service.CreateAsync(customer);
 
-        return CreatedAtAction(nameof(GetByIdAsync), new { id = created.Id }, created);
+        return CreatedAtRoute("GetCustomerById", new { id = created.Id }, created);
     }
 
     [HttpPut("{id:guid}")]
